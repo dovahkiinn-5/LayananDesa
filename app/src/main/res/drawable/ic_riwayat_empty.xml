@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Lingkaran background -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M60,10A50,50 0,1 1,60 110A50,50 0,1 1,60 10Z"/>
+
+    <!-- Dokumen -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,30H70L85,45V85C85,88 83,90 80,90H40C37,90 35,88 35,85V35C35,32 37,30 40,30Z"/>
+
+    <!-- Lipatan pojok -->
+    <path
+        android:fillColor="#D9D9D9"
+        android:pathData="M70,30V45H85Z"/>
+
+    <!-- Garis isi -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M45,52H75V55H45Z"/>
+
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M45,62H75V65H45Z"/>
+
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M45,72H65V75H45Z"/>
+
+</vector>

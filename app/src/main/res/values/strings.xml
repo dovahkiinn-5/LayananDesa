@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Layanan Desa</string>
+    <string name="privacy_text">
+Aplikasi Layanan Desa dibuat sebagai media demonstrasi dan tugas akademik.
+
+1. Aplikasi ini merupakan proyek tugas kuliah dan tidak digunakan untuk layanan administrasi desa yang sebenarnya.
+
+2. Pengguna tidak disarankan memasukkan data pribadi asli seperti:
+• NIK asli
+• Nomor telepon pribadi
+• Email utama
+• Foto identitas asli
+• Informasi sensitif lainnya
+
+3. Seluruh data yang dimasukkan ke dalam aplikasi dianggap sebagai data simulasi untuk keperluan pengujian sistem.
+
+4. Data yang tersimpan dapat digunakan selama proses pengembangan, demonstrasi, dan evaluasi akademik.
+
+5. Pengembang tidak bertanggung jawab atas data pribadi yang sengaja dimasukkan pengguna ke dalam aplikasi demonstrasi ini.
+
+6. Pengguna bertanggung jawab atas kebenaran data yang digunakan selama proses pengujian.
+
+7. Dengan melakukan registrasi akun, pengguna menyatakan telah membaca, memahami, dan menyetujui seluruh ketentuan yang berlaku.
+
+8. Aplikasi ini tidak terafiliasi dengan instansi pemerintahan mana pun dan hanya digunakan sebagai media pembelajaran.
+
+⚠ PERINGATAN:
+Gunakan data dummy saat pengujian aplikasi. Hindari memasukkan data pribadi yang sebenarnya.
+</string>
+</resources>
